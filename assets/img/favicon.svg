@@ -1,4 +1,10 @@
-<svg xmlns="http://www.svg.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="128" fill="#a020f0" />
-  <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="bold" font-size="320">G</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="url(#hexGrad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="hexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" /> 
+      <stop offset="50%" stop-color="#3B82F6" /> 
+      <stop offset="100%" stop-color="#06B6D4" /> 
+    </linearGradient>
+  </defs>
+  <path d="M 50 15 L 20 32 L 20 68 L 50 85 L 80 68 L 80 50 L 50 50 L 50 65 L 35 56" />
 </svg>

@@ -232,7 +232,7 @@ select:focus-visible {
 .logo-link {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.15rem;
   font-family: var(--font-heading);
   font-weight: var(--weight-h2);
   font-size: 1.5rem;
@@ -1679,4 +1679,26 @@ select.form-control {
   height: 40px;
   padding-top: 0;
   padding-bottom: 0;
+}
+/* Update for Gallery Height */
+.masonry-gallery img, .gallery-item img {
+  height: 250px !important;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Hero Images across all pages */
+section:first-of-type {
+  position: relative;
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../img/img1.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+section:first-of-type h1, section:first-of-type p, section:first-of-type span {
+  color: #fff !important;
+}
+
+.hero-bg-added h1, .hero-bg-added h2, .hero-bg-added p, .hero-bg-added span {
+  color: #fff !important;
 }
