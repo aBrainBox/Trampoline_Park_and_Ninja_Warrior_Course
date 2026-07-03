@@ -1688,14 +1688,16 @@ select.form-control {
 }
 
 /* Hero Images across all pages */
-section:first-of-type {
+section:first-of-type:not(.dashboard-content) {
   position: relative;
   background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../img/img1.jpg');
   background-size: cover;
   background-position: center;
   color: #fff;
 }
-section:first-of-type h1, section:first-of-type p, section:first-of-type span {
+section:first-of-type:not(.dashboard-content) h1, 
+section:first-of-type:not(.dashboard-content) p, 
+section:first-of-type:not(.dashboard-content) span {
   color: #fff !important;
 }
 

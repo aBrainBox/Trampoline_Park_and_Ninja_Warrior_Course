@@ -170,7 +170,7 @@ function renderDashboardHome() {
   } else {
     activeBookings.forEach(booking => {
       upcomingDiv.innerHTML += `
-        <div style="background-color: var(--bg-tertiary); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--card-border); margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center;">
+        <div style="background-color: var(--bg-tertiary); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--card-border); margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
           <div>
             <h4 style="font-weight: 600;">${booking.type}</h4>
             <p style="font-size: 0.9rem; color: var(--text-secondary); margin-top: 0.25rem;">Date: <strong>${booking.date}</strong> | Time: <strong>${booking.time}</strong></p>
